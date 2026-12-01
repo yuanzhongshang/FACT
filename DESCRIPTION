@@ -1,0 +1,24 @@
+Package: FACT
+Type: Package
+Title: FACT (Fine-mapping cAusal genes for ordinal Categorical traits
+        in Transcriptome-wide association studies)
+Version: 1.0
+Date: 2026-12-01
+Authors@R: c(
+    person("Lu", "Liu", role = "aut"),
+    person("Zhongshang", "Yuan",
+        role = c("aut", "cre"),
+        email = "yuanzhongshang@sdu.edu.cn")
+    )
+Description: FACT is a unified TWAS fine-mapping method for ordinal categorical traits, with binary traits as a two-category special case. FACT employs a probit model to link the genetically regulated expression (GReX) of genes to ordinal categorical outcomes within a Bayesian framework, while accounting for the uncertainty in estimating the SNP effect on gene expression. 
+License: GPL (>= 3)
+Suggests: tinytest
+Encoding: UTF-8
+Config/roxygen2/version: 8.0.0
+Imports: Rcpp (>= 1.1.2)
+LinkingTo: Rcpp, RcppArmadillo, RcppDist
+NeedsCompilation: yes
+Packaged: 2026-12-01 12:19:32 UTC; luliuu
+Author: Lu Liu [aut],
+  Zhongshang Yuan [aut, cre]
+Maintainer: Zhongshang Yuan <yuanzhongshang@sdu.edu.cn>
