@@ -31,21 +31,21 @@ links:
       url: https://github.com/yuanzhongshang/FACT/issues?state=open
 
 ui:
-  mode: 'light' # 'auto', 'dark', 'light'
+  mode: 'light'
   brand:
     dark: "#00ceff"
-    light: "#36A7B9"
+    light: "#355E7A"
   border_color:
     dark: "#2A58C3"
-    light: "#00ceff"
+    light: "#B6CCD9"
   header:
     trianglify: true
     dark:
       color1: "#062a48"
       color2: "#304e67"
     light:
-      color1: "#336666"
-      color2: "#CC6600"
+      color1: "#294761"
+      color2: "#709DB8"
   masthead:
     color:
       dark: "#fff"
